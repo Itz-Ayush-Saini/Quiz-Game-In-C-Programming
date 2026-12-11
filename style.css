@@ -1,0 +1,223 @@
+/* ---------- Basic setup ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #2b2b2b;
+  background: #ffffff;
+  line-height: 1.5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px 30px;
+  background: #8c2e7c;
+  color: #ffffff;
+}
+
+.topbar h2 {
+  margin: 0;
+}
+
+.topbar nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.topbar nav a:hover {
+  color: #f1d977;
+}
+
+/* ---------- Home section ---------- */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: #f1d977;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 40px;
+  color: #8c2e7c;
+}
+
+/* ---------- Common section ---------- */
+.section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.section h2 {
+  color: #8c2e7c;
+  margin-top: 0;
+}
+
+.grey {
+  max-width: none;
+  background: #f6eaf4;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 10px 26px;
+  border: none;
+  border-radius: 6px;
+  background: #8c2e7c;
+  color: #ffffff;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hero .btn {
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: #6e2362;
+}
+
+/* ---------- About cards ---------- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f6eaf4;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 36px;
+  color: #8c2e7c;
+}
+
+/* ---------- How it works ---------- */
+.steps {
+  display: inline-block;
+  text-align: left;
+  font-size: 18px;
+}
+
+.steps li {
+  margin-bottom: 8px;
+}
+
+/* ---------- Quiz box ---------- */
+.quiz-box {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 25px;
+  border: 2px solid #8c2e7c;
+  border-radius: 10px;
+  text-align: left;
+}
+
+#start-screen,
+#result-screen {
+  text-align: center;
+}
+
+#question-number {
+  color: #8c2e7c;
+  font-weight: bold;
+  margin: 0;
+}
+
+#question-text {
+  margin: 8px 0 15px;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  border: 2px solid #8c2e7c;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.option-btn:hover {
+  background: #f6eaf4;
+}
+
+.option-btn:disabled {
+  cursor: default;
+}
+
+.correct {
+  background: #2e8b57;
+  border-color: #2e8b57;
+  color: #ffffff;
+}
+
+.wrong {
+  background: #c0392b;
+  border-color: #c0392b;
+  color: #ffffff;
+}
+
+#feedback {
+  font-weight: bold;
+}
+
+#next-btn {
+  margin-top: 5px;
+}
+
+/* ---------- Result colours (same as the C program) ---------- */
+.green  { color: #2e8b57; }
+.yellow { color: #d4a017; }
+.red    { color: #c0392b; }
+
+#score-text {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+#message-text {
+  font-size: 18px;
+}
+
+/* ---------- Helper class to hide things ---------- */
+.hidden {
+  display: none;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #8c2e7c;
+  color: #ffffff;
+}
+
+footer p {
+  margin: 0;
+}

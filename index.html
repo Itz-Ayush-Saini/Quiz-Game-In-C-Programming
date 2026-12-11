@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Game Using C</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <h2>Quiz Game Using C</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#how">How It Works</a>
+      <a href="#quiz">Play Quiz</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section class="hero">
+    <h1>Quiz Game Using C</h1>
+    <p>A mini project that tests the basics of C programming.<br>
+       5 random questions out of 25, every time you play.</p>
+    <a class="btn" href="#quiz">Start Playing</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About the Project</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>25</h3>
+        <p>questions on C basics in the question bank</p>
+      </div>
+      <div class="card">
+        <h3>5</h3>
+        <p>random questions are asked in every game</p>
+      </div>
+      <div class="card">
+        <h3>Score</h3>
+        <p>shown at the end in green, yellow or red</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section grey">
+    <h2>How It Works</h2>
+    <ol class="steps">
+      <li>All 25 questions are shuffled randomly.</li>
+      <li>The first 5 questions of the shuffled list are picked.</li>
+      <li>You choose A, B, C or D for each question.</li>
+      <li>The game tells you if your answer is correct or not.</li>
+      <li>After 5 questions, your final score and message are shown.</li>
+    </ol>
+  </section>
+
+  <!-- Quiz game -->
+  <section id="quiz" class="section">
+    <h2>Play the Quiz</h2>
+
+    <div class="quiz-box">
+
+      <!-- Start screen -->
+      <div id="start-screen">
+        <p>You will get 5 random questions each time you play.<br>
+           Choose A, B, C or D for each question.</p>
+        <button id="start-btn" class="btn">Start Quiz</button>
+      </div>
+
+      <!-- Question screen -->
+      <div id="question-screen" class="hidden">
+        <p id="question-number"></p>
+        <h3 id="question-text"></h3>
+        <div id="options"></div>
+        <p id="feedback"></p>
+        <button id="next-btn" class="btn hidden">Next</button>
+      </div>
+
+      <!-- Result screen -->
+      <div id="result-screen" class="hidden">
+        <h3>QUIZ RESULT</h3>
+        <p id="score-text"></p>
+        <p id="message-text"></p>
+        <button id="again-btn" class="btn">Play Again</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>Mini Project: Quiz Game Using C | Made by: Your Name</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
